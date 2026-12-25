@@ -1,5 +1,8 @@
 <a href="https://github.com/EChebelyon">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=C9D1D9&background=00000000&vCenter=true&width=500&lines=Eddy+Chebelyon;Machine+Learning+Engineer" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terrain-dark.svg">
+    <img src="./assets/terrain-light.svg" width="100%" alt="Eddy Chebelyon, Machine Learning Engineer">
+  </picture>
 </a>
 
 ---
